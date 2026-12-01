@@ -1,16 +1,16 @@
 {
   "activity": [
     {
-      "msg": "Update project report clause counts",
+      "msg": "Clean up root scratch scripts, logs, and temporary markdown notes",
       "repo": "Major-Project",
-      "url": "https://github.com/SVatsa12/Major-Project/commit/8f55d079937222621ca2b764c4078cfce43e5e31",
-      "date": "2026-11-21T20:07:49Z"
+      "url": "https://github.com/SVatsa12/Major-Project/commit/765bdbebd7163c74926ea13c59b88a79469987ab",
+      "date": "2026-12-01T02:58:46Z"
     },
     {
-      "msg": "Update project clause counts",
+      "msg": "Align frontend fallback metrics with 0.7712 Macro-F1 paper results",
       "repo": "Major-Project",
-      "url": "https://github.com/SVatsa12/Major-Project/commit/4212206318731dae731ac9e39dcf4ac0fa982b0a",
-      "date": "2026-11-21T20:01:37Z"
+      "url": "https://github.com/SVatsa12/Major-Project/commit/7b833c56c2cd9ff0af57e52d7623fb1df37888cf",
+      "date": "2026-12-01T02:33:05Z"
     },
     {
       "msg": "resolved bugs",
