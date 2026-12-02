@@ -1,16 +1,16 @@
 {
   "activity": [
     {
-      "msg": "Clean up root scratch scripts, logs, and temporary markdown notes",
+      "msg": "updates in the UI",
       "repo": "Major-Project",
-      "url": "https://github.com/SVatsa12/Major-Project/commit/765bdbebd7163c74926ea13c59b88a79469987ab",
-      "date": "2026-12-01T02:58:46Z"
+      "url": "https://github.com/SVatsa12/Major-Project/commit/f0d0a04962f5417b4c744f4ce82e0f0b643e49e3",
+      "date": "2026-12-02T05:23:09Z"
     },
     {
-      "msg": "Align frontend fallback metrics with 0.7712 Macro-F1 paper results",
+      "msg": "made UI updates",
       "repo": "Major-Project",
-      "url": "https://github.com/SVatsa12/Major-Project/commit/7b833c56c2cd9ff0af57e52d7623fb1df37888cf",
-      "date": "2026-12-01T02:33:05Z"
+      "url": "https://github.com/SVatsa12/Major-Project/commit/02f85dc206958516d29c7489310f08a4e8c2af56",
+      "date": "2026-12-02T05:16:21Z"
     },
     {
       "msg": "resolved bugs",
@@ -27,8 +27,8 @@
   ],
   "leetcode": {
     "total": 300,
-    "easy": 114,
-    "medium": 143,
+    "easy": 113,
+    "medium": 144,
     "hard": 43
   }
 }

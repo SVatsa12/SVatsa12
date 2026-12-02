@@ -38,10 +38,10 @@
 <details>
 <summary><sub>activity log · plain text</sub></summary>
 
-- [Clean up root scratch scripts, logs, and temporary markdown notes](https://github.com/SVatsa12/Major-Project/commit/765bdbebd7163c74926ea13c59b88a79469987ab) · `Major-Project` · 13h ago
-- [Align frontend fallback metrics with 0.7712 Macro-F1 paper results](https://github.com/SVatsa12/Major-Project/commit/7b833c56c2cd9ff0af57e52d7623fb1df37888cf) · `Major-Project` · 13h ago
-- [resolved bugs](https://github.com/SVatsa12/carepal-support/commit/8543f024c93b1765b280106feabcafc19dd18e74) · `carepal-support` · 12d ago
-- [&quot;Changes in the login](https://github.com/SVatsa12/carepal-support/commit/56a0a4cb149484b7ad770ae2ff14fb8fe1633d4c) · `carepal-support` · 12d ago
+- [updates in the UI](https://github.com/SVatsa12/Major-Project/commit/f0d0a04962f5417b4c744f4ce82e0f0b643e49e3) · `Major-Project` · 16h ago
+- [made UI updates](https://github.com/SVatsa12/Major-Project/commit/02f85dc206958516d29c7489310f08a4e8c2af56) · `Major-Project` · 16h ago
+- [resolved bugs](https://github.com/SVatsa12/carepal-support/commit/8543f024c93b1765b280106feabcafc19dd18e74) · `carepal-support` · 13d ago
+- [&quot;Changes in the login](https://github.com/SVatsa12/carepal-support/commit/56a0a4cb149484b7ad770ae2ff14fb8fe1633d4c) · `carepal-support` · 13d ago
 
 </details>
 
