@@ -38,10 +38,10 @@
 <details>
 <summary><sub>activity log · plain text</sub></summary>
 
-- [updates in the UI](https://github.com/SVatsa12/Major-Project/commit/f0d0a04962f5417b4c744f4ce82e0f0b643e49e3) · `Major-Project` · 1d ago
-- [made UI updates](https://github.com/SVatsa12/Major-Project/commit/02f85dc206958516d29c7489310f08a4e8c2af56) · `Major-Project` · 1d ago
-- [resolved bugs](https://github.com/SVatsa12/carepal-support/commit/8543f024c93b1765b280106feabcafc19dd18e74) · `carepal-support` · 2w ago
-- [&quot;Changes in the login](https://github.com/SVatsa12/carepal-support/commit/56a0a4cb149484b7ad770ae2ff14fb8fe1633d4c) · `carepal-support` · 2w ago
+- [updates in the UI](https://github.com/SVatsa12/Major-Project/commit/f0d0a04962f5417b4c744f4ce82e0f0b643e49e3) · `Major-Project` · 3d ago
+- [made UI updates](https://github.com/SVatsa12/Major-Project/commit/02f85dc206958516d29c7489310f08a4e8c2af56) · `Major-Project` · 3d ago
+- [feat: implement Groq-powered transcript summarization service and remove shortcut file](https://github.com/SVatsa12/StandNote/commit/5a4721b0b8908dedc3462dc4b80260a82649fe8e) · `StandNote` · 5mo ago
+- [Add Privacy Policy for Edge Store](https://github.com/SVatsa12/StandNote/commit/ecdffbfbe2fd01f1c7aae4bbb91124ea0f68c588) · `StandNote` · 6mo ago
 
 </details>
 
