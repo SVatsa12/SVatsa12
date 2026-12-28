@@ -1,6 +1,18 @@
 {
   "activity": [
     {
+      "msg": "Finalize deterministic agent network and dashboard improvements",
+      "repo": "AgentTrust",
+      "url": "https://github.com/SVatsa12/AgentTrust/commit/c3f645c1d1bfbeeb9fc817fbe67ded148fa455d5",
+      "date": "2026-12-28T06:00:06Z"
+    },
+    {
+      "msg": "Prepare AgentTrust hackathon submission",
+      "repo": "AgentTrust",
+      "url": "https://github.com/SVatsa12/AgentTrust/commit/32105a15550309fc3b0a73fc290e570a02dd7fad",
+      "date": "2026-12-27T21:01:48Z"
+    },
+    {
       "msg": "updates in the UI",
       "repo": "Regulatory-Compliance-LLM",
       "url": "https://github.com/SVatsa12/Regulatory-Compliance-LLM/commit/f0d0a04962f5417b4c744f4ce82e0f0b643e49e3",
@@ -17,12 +29,6 @@
       "repo": "StandNote",
       "url": "https://github.com/SVatsa12/StandNote/commit/5a4721b0b8908dedc3462dc4b80260a82649fe8e",
       "date": "2026-06-09T21:26:10Z"
-    },
-    {
-      "msg": "Add Privacy Policy for Edge Store",
-      "repo": "StandNote",
-      "url": "https://github.com/SVatsa12/StandNote/commit/ecdffbfbe2fd01f1c7aae4bbb91124ea0f68c588",
-      "date": "2026-06-07T18:07:00Z"
     }
   ],
   "leetcode": {
